@@ -32,5 +32,5 @@ dhcp:x:996:996::/var/run/dhcp:/bin/false
 rpc:x:997:997::/:/bin/false
 sshd:x:998:998::/var/run/sshd:/bin/false
 polkitd:x:999:999::/etc/polkit-1:/bin/sh
-torizon:x:1000:1000::/home/torizon:/bin/zsh
+torizon:x:1000:1000::/home/torizon:
 nobody:x:65534:65534:nobody:/nonexistent:/bin/sh
